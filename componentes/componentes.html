@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca de componentes | RIWI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="py-4 border-bottom">
+    <div class="container">
+      <a href="../index.html" class="btn btn-outline-primary btn-sm mb-3">← Volver a la plantilla</a>
+      <h1 class="h2">Biblioteca de componentes Bootstrap 5</h1>
+      <p class="text-secondary mb-0">Copia los bloques que necesites y adapta textos, clases e identificadores.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- 1. GRID: 2, 3 o 4 columnas según breakpoint -->
+    <section class="mb-5">
+      <h2 class="h4">1. Sistema Grid</h2>
+      <p class="text-secondary">Cada fila tiene 12 columnas. Ejemplo: col-md-6 crea dos columnas en pantallas medianas o mayores.</p>
+      <div class="row g-3">
+        <div class="col-12 col-md-6"><div class="p-3 bg-primary text-white rounded">col-12 col-md-6</div></div>
+        <div class="col-12 col-md-6"><div class="p-3 bg-secondary text-white rounded">col-12 col-md-6</div></div>
+        <div class="col-12 col-md-4"><div class="p-3 bg-dark text-white rounded">col-md-4</div></div>
+        <div class="col-12 col-md-4"><div class="p-3 bg-dark text-white rounded">col-md-4</div></div>
+        <div class="col-12 col-md-4"><div class="p-3 bg-dark text-white rounded">col-md-4</div></div>
+      </div>
+    </section>
+
+    <!-- 2. BOTONES -->
+    <section class="mb-5">
+      <h2 class="h4">2. Botones</h2>
+      <div class="d-flex flex-wrap gap-2">
+        <button class="btn btn-primary" type="button">Primary</button>
+        <button class="btn btn-secondary" type="button">Secondary</button>
+        <button class="btn btn-success" type="button">Success</button>
+        <button class="btn btn-danger" type="button">Danger</button>
+        <button class="btn btn-outline-primary" type="button">Outline</button>
+        <button class="btn btn-primary btn-lg" type="button">Grande</button>
+        <button class="btn btn-primary btn-sm" type="button">Pequeño</button>
+      </div>
+    </section>
+
+    <!-- 3. CARDS: duplica la columna para crear más tarjetas -->
+    <section class="mb-5">
+      <h2 class="h4">3. Cards</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <img src="https://placehold.co/600x350" class="card-img-top" alt="Imagen de ejemplo">
+            <div class="card-body">
+              <h3 class="h5 card-title">Título de tarjeta</h3>
+              <p class="card-text">Texto descriptivo corto para explicar el contenido.</p>
+              <a href="#" class="btn btn-primary">Ver más</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FORMULARIO: label debe coincidir con el id del input -->
+    <section class="mb-5">
+      <h2 class="h4">4. Formulario</h2>
+      <form>
+        <div class="mb-3">
+          <label for="nombreEjemplo" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombreEjemplo" placeholder="Escribe tu nombre">
+        </div>
+        <div class="mb-3">
+          <label for="emailEjemplo" class="form-label">Correo</label>
+          <input type="email" class="form-control" id="emailEjemplo" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="mb-3">
+          <label for="selectEjemplo" class="form-label">Selecciona una opción</label>
+          <select class="form-select" id="selectEjemplo">
+            <option selected disabled>Elige...</option>
+            <option value="uno">Opción uno</option>
+            <option value="dos">Opción dos</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="mensajeEjemplo" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensajeEjemplo" rows="4"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- 5. ACCORDION: cada id debe ser único dentro de la página -->
+    <section class="mb-5">
+      <h2 class="h4">5. Accordion / preguntas frecuentes</h2>
+      <div class="accordion" id="accordionEjemplo">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaUno" aria-expanded="true" aria-controls="respuestaUno">Pregunta uno</button>
+          </h3>
+          <div id="respuestaUno" class="accordion-collapse collapse show" data-bs-parent="#accordionEjemplo">
+            <div class="accordion-body">Respuesta o contenido de la primera pregunta.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaDos" aria-expanded="false" aria-controls="respuestaDos">Pregunta dos</button>
+          </h3>
+          <div id="respuestaDos" class="accordion-collapse collapse" data-bs-parent="#accordionEjemplo">
+            <div class="accordion-body">Respuesta o contenido de la segunda pregunta.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MODAL: cambia el id en data-bs-target y en el div del modal -->
+    <section class="mb-5">
+      <h2 class="h4">6. Modal</h2>
+      <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#modalEjemplo">Abrir modal</button>
+      <div class="modal fade" id="modalEjemplo" tabindex="-1" aria-labelledby="tituloModal" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title fs-5" id="tituloModal">Título del modal</h3>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">Contenido del mensaje emergente.</div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+              <button type="button" class="btn btn-primary">Confirmar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. UTILIDADES: ejemplos rápidos de espaciado, texto y display -->
+    <section class="mb-5">
+      <h2 class="h4">7. Clases utilitarias frecuentes</h2>
+      <div class="p-3 mb-2 bg-light border rounded">p-3 = padding en los cuatro lados</div>
+      <p class="mt-3 mb-1 text-primary fw-bold">mt-3 · mb-1 · text-primary · fw-bold</p>
+      <div class="d-flex justify-content-between align-items-center gap-2 flex-wrap border rounded p-3">
+        <span> d-flex + justify-content-between </span>
+        <span class="badge text-bg-success">Badge</span>
+      </div>
+      <p class="small text-secondary mt-2 mb-0">Otras útiles: w-100, h-100, mx-auto, text-center, rounded, shadow, gap-3, d-none, d-md-block.</p>
+    </section>
+  </main>
+
+  <!-- Bundle oficial de Bootstrap: habilita los componentes interactivos de Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

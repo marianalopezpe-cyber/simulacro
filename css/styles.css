@@ -1,0 +1,164 @@
+/* =========================================================
+   RIWI STARTER KIT - CSS PERSONALIZADO
+   Modifica las variables para adaptar rápidamente los colores.
+   Bootstrap ya incluye estilos base y sistema responsive.
+   ========================================================= */
+
+/* 1. VARIABLES GLOBALES */
+:root {
+  --color-primary: #5b4bdb;
+  --color-primary-dark: #4032b5;
+  --color-dark: #202235;
+  --color-muted: #687080;
+  --color-light: #f5f6fa;
+  --font-main: Arial, Helvetica, sans-serif;
+  --radius-card: 1rem;
+}
+
+/* 2. RESET / ESTILOS GENERALES */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 3. PERSONALIZAR COLORES DE BOOTSTRAP */
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-dark);
+  --bs-btn-hover-border-color: var(--color-primary-dark);
+  --bs-btn-active-bg: var(--color-primary-dark);
+}
+
+.text-primary {
+  color: var(--color-primary) !important;
+}
+
+/* 4. CLASES REUTILIZABLES */
+.section-space {
+  padding: 5rem 0;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* 5. HERO */
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+}
+
+/* 6. CARDS */
+.card {
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img-top {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* 7. LISTA CON CHECKS */
+.check-list li {
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+/* 8. BANNER CTA */
+.cta-panel {
+  color: #fff;
+  background: linear-gradient(135deg, var(--color-primary), #8a65df);
+}
+
+/* 9. FORMULARIOS */
+.form-control,
+.form-select {
+  min-height: 48px;
+  border-radius: 0.65rem;
+}
+
+textarea.form-control {
+  min-height: auto;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgb(91 75 219 / 15%);
+}
+
+/* 10. FOOTER */
+.footer {
+  color: #fff;
+  background: var(--color-dark);
+}
+
+.footer a {
+  color: #fff;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* 11. RESPONSIVE: ajustes adicionales a los breakpoints de Bootstrap */
+@media (max-width: 767.98px) {
+  .section-space {
+    padding: 3.5rem 0;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .display-4 {
+    font-size: clamp(2.2rem, 9vw, 3.5rem);
+  }
+}
